@@ -1,0 +1,13 @@
+# Credenciais e configurações locais (não subir para o GitHub)
+**/secrets.h
+
+# Arquivos temporários e de build (Arduino / ESP32 / IDE)
+build/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+.DS_Store
+Thumbs.db
+
